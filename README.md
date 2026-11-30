@@ -98,3 +98,16 @@ Building the index requires one pass through all catalog records, which is O(n) 
 The index uses additional storage because it stores a dictionary entry for each book ID and its associated record.
 
 Reusing an existing index differs from rebuilding it each time because the setup work is performed only once. After the index has been created, many lookups can use the same index. Rebuilding the index for every request would repeat the same O(n) setup cost over and over again.
+
+## Instructor Comments
+
+### Quality Work
+
+- Your README accurately explains scan cases and the growth of scanning, indexing, and repeated halving.
+- Your one-lookup versus repeated-lookup recommendations account for index construction, storage, and reuse.
+- Garrett's shared-work notes document your joint decision about whether to add the optional multi-query feature.
+
+### Suggested Improvements
+
+- Match the import name to the supplied data module so the application runs. Align your test file with the single-ID lookup functions and cover first/last/absent IDs, equivalent results, repeated-request order, unchanged records, and duplicate-ID rejection.
+- Finish the README test-coverage note and include your individual partner, contribution, and assistance details in the personal submission.
